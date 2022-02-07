@@ -81,5 +81,18 @@ pvp:
 - pvp.location.changeWorld.enable : If changeWorld is enable.
 - pvp.location.changeWorld.worldName : Name of the another world
 
+Here is a another event I made 👍 
+
+```yml
+end:
+  location:
+    X: '100'
+    Y: '100'
+    Z: '100'
+    changeWorld:
+      enable: true
+      worldName: world_the_end
+```
+
 #### WARNING ! 
 #### TO USE CHANGEWORLD, YOU MUST HAVE MULTIVERSE CORE ON YOUR SERVER !
